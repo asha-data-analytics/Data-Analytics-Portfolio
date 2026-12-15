@@ -142,6 +142,7 @@ A collection of SQL queries and practical database exercises.
 **Technologies:** SQL, MySQL
 
 ---
+**GitHub Repository:** [View ShopZone Project](https://github.com/asha-data-analytics/ShopZone-E-Commerce-BI-Analytics)
 
 ## 📚 Currently Learning
 
